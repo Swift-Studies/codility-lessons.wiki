@@ -26,9 +26,9 @@ public func solution(_ A : inout [Int], _ K : Int) -> [Int] {
 ## Explanation
 
 1. First we need to make some validations and check if **there is no need to rotate the array**. So, we will not have to rotate the array when:
-- The array is empty
-- The number of items is equal to the number of rotations
-- The number of rotations is zero
+    - The array is empty
+    - The number of items is equal to the number of rotations
+    - The number of rotations is zero
 
 2. Now we should discover the** real number of rotations**. The modulus returns the same value as `K` if `K` is less than or equal `A.count`, otherwise, returns the remaining. Once we already checked if the array count is zero, there is no risk of **division by zero** here.
 
