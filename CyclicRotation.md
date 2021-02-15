@@ -35,3 +35,6 @@ public func solution(_ A : inout [Int], _ K : Int) -> [Int] {
 3. Given the real number of rotations we should slice the array starting from its `startIndex` until the number of rotations (-1). **The slice operation will save us from using loops.**
 
 4. Finally, we take that slice and append it at the end of the array.
+
+## Results
+- Complexity: _O(1)_
